@@ -1,0 +1,9 @@
+{
+	"private": true,
+	"scripts": {
+		"minify": "node scripts/minify.mjs"
+	},
+	"dependencies": {
+		"terser": "^5.46.0"
+	}
+}
