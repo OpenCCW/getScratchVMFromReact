@@ -4,6 +4,6 @@
 		"minify": "node scripts/minify.mjs"
 	},
 	"dependencies": {
-		"terser": "^5.46.0"
+		"terser": "^5.51.3"
 	}
 }
